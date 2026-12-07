@@ -35,7 +35,7 @@
           "yaw": { "type": "number", "description": "Начальный угол поворота (азимут)" },
           "pitch": { "type": "number", "description": "Начальный наклон вверх/вниз" },
           "hfov": { "type": "number", "description": "Начальный угол обзора (зум)" },
-          "type": { "type": "string", "enum": ["multires", "equirectangular"] },
+          "type": { "type": "string", "enum": ["multires", "equirectangular", "cubemap"] },
           "panorama": { "type": "string", "description": "Путь к одиночному файлу равнопромежуточной панорамы" },
           "multiRes": {
             "type": "object",
